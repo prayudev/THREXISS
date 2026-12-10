@@ -1,0 +1,71 @@
+Feature,Importance
+Average Packet Size,0.1551381
+Bwd Packet Length Std,0.1523326
+Packet Length Variance,0.14664894
+Fwd Packet Length Max,0.072824955
+Packet Length Std,0.054129403
+Bwd Header Length,0.05127396
+Max Packet Length,0.04460747
+Bwd Packet Length Mean,0.0388562
+Avg Bwd Segment Size,0.031969316
+Fwd Header Length.1,0.0267122
+Fwd Packet Length Mean,0.022865588
+Subflow Bwd Bytes,0.016117532
+Fwd Packet Length Std,0.01218922
+Fwd Header Length,0.010679865
+Fwd IAT Mean,0.010664467
+Active Std,0.010527292
+Destination Port,0.010155355
+Bwd IAT Std,0.009316905
+Init_Win_bytes_backward,0.0074445186
+Total Length of Bwd Packets,0.0074294596
+Fwd IAT Min,0.006410995
+Flow IAT Mean,0.0062508034
+Packet Length Mean,0.0056422134
+Idle Min,0.005611366
+PSH Flag Count,0.005174933
+Bwd Packet Length Max,0.0048904284
+Flow IAT Min,0.0047148
+Min Packet Length,0.00411813
+min_seg_size_forward,0.0040333034
+Idle Mean,0.0040034913
+Flow Bytes/s,0.0039569167
+Idle Max,0.0038084527
+Total Backward Packets,0.0034908676
+Fwd IAT Total,0.0033573161
+Active Min,0.0029923501
+Subflow Fwd Bytes,0.0029776138
+Total Fwd Packets,0.0027607256
+Subflow Fwd Packets,0.0025051523
+Init_Win_bytes_forward,0.0023536996
+Bwd IAT Mean,0.0022022256
+Bwd Packets/s,0.0021728582
+ACK Flag Count,0.0020578199
+Bwd IAT Min,0.0020204382
+Fwd Packets/s,0.0019255567
+Flow Packets/s,0.0017217227
+Fwd IAT Max,0.0017171431
+Flow Duration,0.0016746826
+Bwd Packet Length Min,0.0015762228
+Flow IAT Std,0.0015185645
+Active Max,0.0014908436
+URG Flag Count,0.0013328778
+Avg Fwd Segment Size,0.0010920183
+Total Length of Fwd Packets,0.0010079696
+FIN Flag Count,0.0009750399
+Fwd PSH Flags,0.00064653624
+act_data_pkt_fwd,0.0006016859
+Fwd IAT Std,0.0005662103
+Bwd IAT Total,0.00052892946
+Flow IAT Max,0.00044517303
+Fwd Packet Length Min,0.00043527092
+Down/Up Ratio,0.0003945579
+Bwd IAT Max,0.00034028283
+Subflow Bwd Packets,0.00025243187
+Active Mean,0.00013419535
+SYN Flag Count,0.00011799173
+Idle Std,0.00011378153
+Fwd URG Flags,0.0
+CWE Flag Count,0.0
+RST Flag Count,0.0
+ECE Flag Count,0.0
